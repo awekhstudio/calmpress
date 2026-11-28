@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <rect width="1200" height="480" fill="#ece8de"/>
+  <g stroke="#d5d1c6" stroke-width="1.5">
+    <line x1="150" y1="0" x2="150" y2="480"/>
+    <line x1="450" y1="0" x2="450" y2="480"/>
+    <line x1="750" y1="0" x2="750" y2="480"/>
+    <line x1="1050" y1="0" x2="1050" y2="480"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+  </g>
+  <rect x="96" y="72" width="480" height="336" rx="16" fill="#fdfcf9" stroke="#d5d1c6" stroke-width="2"/>
+  <rect x="136" y="116" width="52" height="52" rx="12" fill="#385243"/>
+  <path d="M150 155V129l24 26v-26" fill="none" stroke="#f6f4ee" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="208" y="152" font-family="Georgia, serif" font-size="34" fill="#1d201e">Northwind</text>
+  <rect x="136" y="210" width="380" height="14" rx="5" fill="#5d615c" opacity="0.4"/>
+  <rect x="136" y="238" width="310" height="14" rx="5" fill="#5d615c" opacity="0.4"/>
+  <rect x="136" y="294" width="90" height="72" rx="8" fill="#f6f4ee" stroke="#d5d1c6"/>
+  <rect x="242" y="294" width="90" height="72" rx="8" fill="#385243"/>
+  <rect x="348" y="294" width="90" height="72" rx="8" fill="#1d201e"/>
+  <rect x="454" y="294" width="90" height="72" rx="8" fill="#ece8de" stroke="#d5d1c6"/>
+
+  <rect x="616" y="72" width="488" height="336" rx="16" fill="#202522"/>
+  <path d="M700 288V192l92 96v-96" fill="none" stroke="#f6f4ee" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="824" y="254" font-family="Georgia, serif" font-size="44" fill="#f6f4ee">Northwind</text>
+  <text x="824" y="288" font-family="ui-sans-serif, sans-serif" font-size="16" fill="#e6ece7" opacity="0.75">BRAND GUIDELINES &amp; MEDIA KIT</text>
+</svg>
